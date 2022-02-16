@@ -4,9 +4,9 @@
   "description": "",
   "main": "./build/index.js",
   "scripts": {
-    "start": "webpack serve --config build-utils/webpack.config.js --env env=dev",
-    "build": "webpack --config build-utils/webpack.config.js --env env=prod",
-    "build:analyze": "npm run build -- --env addon=bundleanalyze",
+    "start": "node init && webpack serve --config build-utils/webpack.config.js --env env=dev",
+    "build": "node init && webpack --config build-utils/webpack.config.js --env env=prod",
+    "build:analyze": "node init && npm run build -- --env addon=bundleanalyze",
     "lint:fix": "eslint --ext .js --ext .jsx src --fix",
     "lint": "eslint --ext .js --ext .jsx src",
     "test": "lint-staged",
